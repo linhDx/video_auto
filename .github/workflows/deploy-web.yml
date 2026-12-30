@@ -20,7 +20,7 @@ jobs:
         working-directory: web
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: 57d0db964cfd14e9ed9803d5c15bdceb
+      CLOUDFLARE_ACCOUNT_ID: b962ac1088d2735a302581d2103fdfd3
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
