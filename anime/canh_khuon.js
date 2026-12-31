@@ -165,7 +165,7 @@ sau: cổng tam quan
 bên: cây, lư hương
 chien_truong | Chiến trường chân núi | chiến trường, bãi chiến trường, chân núi, trận địa, bãi trận | ngoài trời, cổ tích | sàn #9aa864 cỏ
 sau: cờ hiệu, tảng đá, cờ hiệu
-bên: tảng đá, lều tranh
+bên: tảng đá, tảng đá
 rung_ngay | Rừng ban ngày | rừng ban ngày, rừng xanh, rừng già, cánh rừng | ngoài trời, cổ tích | sàn #6f9a4a cỏ
 sau: cây, cây, cây
 bên: bụi cây, tảng đá

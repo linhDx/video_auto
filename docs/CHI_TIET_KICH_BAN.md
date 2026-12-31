@@ -111,6 +111,11 @@ VẼ ĐỒ: củ gừng | khuôn: quả dài | màu: #d8a860 #c8904a
 Máy hiểu: tóc (xù, chải, búi, dài, hói, trọc) và màu, râu, ria, kính, loại áo và màu, quần, váy, tạp dề, mũ, béo, gầy, cao, thấp, da ngăm, nam, nữ. Hơn 100 nghề có sẵn trong `NGHE` ở `anime/ghep_vai.js`, mỗi nghề là một câu tả.
 Nghề chưa có thì trang nhờ AI tả hộ, thêm vào cuối kịch bản: `VẼ NGƯỜI: người nuôi ong = chú hàng xóm, áo khoác #f4f0e0, quần trắng, mũ rơm vàng, có ria`.
 
+### Anime: cưỡi thú và cử chỉ thời xưa
+Cưỡi viết trong ngoặc sau tên nhân vật: `Gióng (giận, cưỡi ngựa sắt)`, `[Gióng: cưỡi ngựa sắt, cầm roi sắt]`. Thú cưỡi được: `con ngựa`, `ngựa sắt`, `con trâu`; chỉ ghi `cưỡi` thì là ngựa. Người đi hay chạy thì thú bước theo. `xuống ngựa` để xuống, trong các cảnh sau người vẫn ngồi trên thú tới khi xuống. Cận mặt thì thú ẩn đi cho khỏi che hình. Mẫu: `anime/mau/cuoi_ngua.txt`.
+
+Cử chỉ thêm: `nằm`, `vươn vai`, `vung vũ khí` (vung kiếm, vung roi), `bắn cung`, `ném`, `nhổ` (nhổ tre), `gánh`, `múa`, `thổi sáo`, `bay`, `bay lên trời`. `vung vũ khí`, `bắn cung`, `ném` và `bay lên trời` điều khiển tay phải kể cả khi đang cầm đồ dài.
+
 ## Hình tự thêm ở mọi phần mềm
 
 Bốn phần mềm dùng chung một kho hình của Anime. Sửa đồ vật hay bối cảnh trong `anime/` xong thì chạy `python anime/gop_hinh.py`, tệp `anime/hinh_chung.js` sẽ được làm lại.
