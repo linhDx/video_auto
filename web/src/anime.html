@@ -81,7 +81,7 @@ if(typeof docKB!=='function'){$('login').hidden=false;return}
 let che='ke',DS=[]
 const GOI={ke:'Ví dụ: lần đầu đi làm thêm, nghe nhầm lời ông chủ',duhoc:'Ví dụ: mẹ gọi điện đúng lúc đang ăn mì gói',cotich:'Ví dụ: Cây khế, hoặc một chuyện mới về cậu bé tốt bụng'}
 const canhDs=k=>Object.values(KHO).filter(c=>!c.tu).filter(c=>k==='cotich'?c.kenh==='cotich':c.kenh!=='cotich'||/làng cổ/i.test(c.ten)).map(c=>c.ten).join('; ')
-const COT=/^(trai_ngheo|co_tam|co_cam|di_ghe|but|vua|hoang_hau|hoang_tu|cong_chua|linh|phu_ong|me_ngheo|yeu_quai)$/
+const COT=/^(trai_ngheo|co_tam|co_cam|di_ghe|but|vua|hoang_hau|hoang_tu|cong_chua|linh|phu_ong|me_ngheo|yeu_quai|trang_si|tuong_giac|su_gia|ong_do|ly_truong|tho_ren|ong_chai|tien_nu|son_tinh|thuy_tinh|be_trai_xua|be_gai_xua|quan_linh)$/
 const vaiDs=k=>Object.values(VAI).filter(v=>v.ten&&!v.tu&&(k==='cotich'?COT.test(v.id)||/^(ong|ba|be_trai|be_gai)$/.test(v.id):!COT.test(v.id))).map(v=>v.ten).join(', ')
 const NETDS='bình thường, cười, mừng rỡ, buồn, khóc, giận, ngạc nhiên, lạnh, vênh',cuDs=()=>Object.keys(CUCHI).filter(x=>x!=='nói'&&x!=='đi vào').join(', ')
 const dang=(k,p)=>{const chu=Math.round(p*(k==='ke'?250:215)/10)*10;return `Độ dài: khoảng ${String(p).replace('.',',')} phút, tức khoảng ${chu} chữ lời đọc${k==='ke'?`, khoảng ${Math.round(chu/12)} câu KỂ`:''}. Viết ĐỦ số chữ.

@@ -150,5 +150,31 @@ bên: hàng rào, luống rau
 be_boi | Bể bơi | hồ bơi, bên hồ, đài phun nước | ngoài trời | sàn #d8e4e8 gạch
 sau: ô che nắng, hồ nước
 bên: bụi hoa, chậu cây
+luy_tre | Lũy tre làng | lũy tre, lũy tre làng, rặng tre, bờ tre, rừng tre, khóm tre | ngoài trời, cổ tích | sàn #a8905a đất
+sau: bụi tre, lều tranh, giếng làng
+bên: bụi tre, hàng rào tre
+lo_ren | Lò rèn | lò rèn, xưởng rèn, lò lửa rèn, bễ rèn | trong nhà, cổ tích | tường #d8b890 | sàn #8a6a4a đất
+sau: đe rèn, lò rèn
+tường: dụng cụ rèn
+bên: đống củi, chum vại
+dinh_lang | Đình làng | đình làng, cửa đình, mái đình, sân đình làng | ngoài trời, cổ tích | sàn #b8a47a gạch
+sau: ngôi đình
+bên: cây, bụi cây
+chua_co | Chùa cổ, đền miếu | chùa, ngôi chùa, sân chùa, chùa cổ, đền, ngôi đền, đền thờ, miếu, miếu thờ, miếu cổ | ngoài trời, cổ tích | sàn #a8a090 gạch
+sau: cổng tam quan
+bên: cây, lư hương
+chien_truong | Chiến trường chân núi | chiến trường, bãi chiến trường, chân núi, trận địa, bãi trận | ngoài trời, cổ tích | sàn #9aa864 cỏ
+sau: cờ hiệu, tảng đá, cờ hiệu
+bên: tảng đá, lều tranh
+rung_ngay | Rừng ban ngày | rừng ban ngày, rừng xanh, rừng già, cánh rừng | ngoài trời, cổ tích | sàn #6f9a4a cỏ
+sau: cây, cây, cây
+bên: bụi cây, tảng đá
+bien_dao | Bờ biển hoang, đảo | bờ biển hoang, đảo hoang, hòn đảo, bãi biển xưa, ngoài đảo | ngoài trời, cổ tích | sàn #ecd9a0 cát
+nền: biển
+sau: cây dừa, tảng đá, cây dừa
+bên: lều tranh, tảng đá
+canh_dong_xua | Cánh đồng xưa | cánh đồng xưa, ruộng xưa, đồng lúa xưa | ngoài trời, cổ tích | sàn #7fae5a cỏ
+sau: đống rơm, lều tranh, đống rơm
+bên: bụi tre, cây chuối
 `.trim().split('\n');
-{let c=null;const xong=()=>{if(c)taoCanh(c.id,c,{goi:c.goi});};for(const l of CANH_KHUON){const p=l.split('|').map(s=>s.trim());if(p.length>3){xong();c={id:p[0],ten:p[1],goi:p[2].split(',').map(s=>s.trim()).filter(Boolean),ngoai:/ngoài/.test(p[3]),L:[]};for(const q of p.slice(4)){const m=(q.match(/#[0-9a-f]{6}/i)||[])[0];if(/^tường/.test(q))c.tuong=m;if(/^sàn/.test(q)){c.san=m;c.kieu=q;}}}else c.L.push(l);}xong();}
+{let c=null;const xong=()=>{if(c)taoCanh(c.id,c,{goi:c.goi,...(c.ct?{kenh:'cotich'}:{})});};for(const l of CANH_KHUON){const p=l.split('|').map(s=>s.trim());if(p.length>3){xong();c={id:p[0],ten:p[1],goi:p[2].split(',').map(s=>s.trim()).filter(Boolean),ngoai:/ngoài/.test(p[3]),ct:/cổ tích/.test(p[3]),L:[]};for(const q of p.slice(4)){const m=(q.match(/#[0-9a-f]{6}/i)||[])[0];if(/^tường/.test(q))c.tuong=m;if(/^sàn/.test(q)){c.san=m;c.kieu=q;}}}else c.L.push(l);}xong();}
